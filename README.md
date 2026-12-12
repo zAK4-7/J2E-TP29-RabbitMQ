@@ -1,4 +1,4 @@
-# J2E-TP17-RabbitMQ
+# J2E-TP29-RabbitMQ
 
 # Présence du exchange 2iteExchange
 
